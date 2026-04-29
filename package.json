@@ -1,0 +1,12 @@
+{
+  "name": "credentials-to-traces-portal",
+  "version": "1.0.0",
+  "description": "Working portal version of the Credentials to Traces skill simulator",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

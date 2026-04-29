@@ -1,0 +1,779 @@
+{
+  "users": [
+    {
+      "username": "Diya Mantri",
+      "password": "demo123",
+      "displayName": "Diya Mantri",
+      "userLevel": "specialist",
+      "week": 8,
+      "reviewCredits": 5,
+      "skills": [
+        {
+          "id": "s1",
+          "name": "Visual Communication",
+          "score": 64,
+          "lastActive": 8,
+          "history": [
+            {
+              "w": 1,
+              "s": 18
+            },
+            {
+              "w": 3,
+              "s": 29
+            },
+            {
+              "w": 5,
+              "s": 41
+            },
+            {
+              "w": 7,
+              "s": 55
+            },
+            {
+              "w": 8,
+              "s": 64
+            }
+          ],
+          "works": [
+            {
+              "id": "w1",
+              "type": "project",
+              "title": "Quarterly campaign deck redesign",
+              "detail": "Reworked visual hierarchy and stakeholder presentation flow for the Q2 campaign review.",
+              "week": 5,
+              "validations": [
+                {
+                  "id": "v1",
+                  "by": "Akshay Singh",
+                  "levelGap": 0,
+                  "stance": 1,
+                  "credits": 1
+                },
+                {
+                  "id": "v2",
+                  "by": "Naina Kapoor",
+                  "levelGap": 1,
+                  "stance": 1,
+                  "credits": 1
+                }
+              ]
+            },
+            {
+              "id": "w2",
+              "type": "review",
+              "title": "Design review memo",
+              "detail": "Published structured review notes for the onboarding flow refresh.",
+              "week": 8,
+              "validations": [
+                {
+                  "id": "v3",
+                  "by": "Akshay Singh",
+                  "levelGap": 0,
+                  "stance": -1,
+                  "credits": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s2",
+          "name": "Systems Thinking",
+          "score": 48,
+          "lastActive": 7,
+          "history": [
+            {
+              "w": 2,
+              "s": 16
+            },
+            {
+              "w": 4,
+              "s": 27
+            },
+            {
+              "w": 6,
+              "s": 38
+            },
+            {
+              "w": 7,
+              "s": 48
+            }
+          ],
+          "works": [
+            {
+              "id": "w3",
+              "type": "collaboration",
+              "title": "Process mapping sprint",
+              "detail": "Mapped cross-team dependencies across design, content and analytics for release planning.",
+              "week": 6,
+              "validations": [
+                {
+                  "id": "v4",
+                  "by": "Ishita Rao",
+                  "levelGap": 1,
+                  "stance": 1,
+                  "credits": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s3",
+          "name": "Research Methods",
+          "score": 31,
+          "lastActive": 4,
+          "history": [
+            {
+              "w": 1,
+              "s": 12
+            },
+            {
+              "w": 2,
+              "s": 18
+            },
+            {
+              "w": 4,
+              "s": 31
+            }
+          ],
+          "works": [
+            {
+              "id": "w4",
+              "type": "documentation",
+              "title": "User interview synthesis",
+              "detail": "Structured findings from 12 interviews into a tagged evidence archive.",
+              "week": 4,
+              "validations": [
+                {
+                  "id": "v5",
+                  "by": "Naina Kapoor",
+                  "levelGap": 1,
+                  "stance": 1,
+                  "credits": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s1776881292199",
+          "name": "painting",
+          "score": 0,
+          "lastActive": 8,
+          "history": [
+            {
+              "w": 8,
+              "s": 0
+            }
+          ],
+          "works": []
+        }
+      ],
+      "audit": [
+        {
+          "week": 5,
+          "type": "action",
+          "skill": "Visual Communication",
+          "detail": "Posted work: Quarterly campaign deck redesign",
+          "pts": 6
+        },
+        {
+          "week": 5,
+          "type": "validation",
+          "skill": "Visual Communication",
+          "detail": "Akshay Singh validated the work as an equal-level reviewer.",
+          "pts": 3
+        },
+        {
+          "week": 5,
+          "type": "validation",
+          "skill": "Visual Communication",
+          "detail": "Naina Kapoor validated the work from one level above.",
+          "pts": 4
+        },
+        {
+          "week": 6,
+          "type": "action",
+          "skill": "Systems Thinking",
+          "detail": "Posted work: Process mapping sprint",
+          "pts": 4
+        },
+        {
+          "week": 6,
+          "type": "validation",
+          "skill": "Systems Thinking",
+          "detail": "Ishita Rao validated the work from one level above.",
+          "pts": 4
+        },
+        {
+          "week": 4,
+          "type": "action",
+          "skill": "Research Methods",
+          "detail": "Posted work: User interview synthesis",
+          "pts": 3
+        },
+        {
+          "week": 4,
+          "type": "validation",
+          "skill": "Research Methods",
+          "detail": "Naina Kapoor validated the work from one level above.",
+          "pts": 4
+        },
+        {
+          "week": 8,
+          "type": "action",
+          "skill": "Visual Communication",
+          "detail": "Posted work: Design review memo",
+          "pts": 3
+        },
+        {
+          "week": 8,
+          "type": "contest",
+          "skill": "Visual Communication",
+          "detail": "Akshay Singh contested the work: Design review memo",
+          "pts": -3
+        }
+      ]
+    },
+    {
+      "username": "Akshay Singh",
+      "password": "demo123",
+      "displayName": "Akshay Singh",
+      "userLevel": "specialist",
+      "week": 8,
+      "reviewCredits": 5,
+      "skills": [
+        {
+          "id": "s1",
+          "name": "Visual Communication",
+          "score": 52,
+          "lastActive": 8,
+          "history": [
+            {
+              "w": 2,
+              "s": 16
+            },
+            {
+              "w": 4,
+              "s": 28
+            },
+            {
+              "w": 6,
+              "s": 39
+            },
+            {
+              "w": 8,
+              "s": 52
+            }
+          ],
+          "works": [
+            {
+              "id": "aw1",
+              "type": "project",
+              "title": "Sales dashboard storyboarding",
+              "detail": "Built the narrative structure and visual hierarchy for the monthly sales insights deck.",
+              "week": 8,
+              "validations": [
+                {
+                  "id": "av1",
+                  "by": "Diya Mantri",
+                  "levelGap": 0,
+                  "stance": 1,
+                  "credits": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s2",
+          "name": "Systems Thinking",
+          "score": 44,
+          "lastActive": 7,
+          "history": [
+            {
+              "w": 1,
+              "s": 14
+            },
+            {
+              "w": 3,
+              "s": 24
+            },
+            {
+              "w": 5,
+              "s": 33
+            },
+            {
+              "w": 7,
+              "s": 44
+            }
+          ],
+          "works": [
+            {
+              "id": "aw2",
+              "type": "implementation",
+              "title": "Ops workflow cleanup",
+              "detail": "Reduced handoff friction between reporting and operations by redesigning the weekly workflow.",
+              "week": 7,
+              "validations": []
+            }
+          ]
+        },
+        {
+          "id": "s3",
+          "name": "Research Methods",
+          "score": 36,
+          "lastActive": 6,
+          "history": [
+            {
+              "w": 2,
+              "s": 12
+            },
+            {
+              "w": 4,
+              "s": 23
+            },
+            {
+              "w": 6,
+              "s": 36
+            }
+          ],
+          "works": [
+            {
+              "id": "aw3",
+              "type": "documentation",
+              "title": "Competitor insight brief",
+              "detail": "Compiled secondary research and structured competitor signals into a short evidence brief.",
+              "week": 6,
+              "validations": [
+                {
+                  "id": "av2",
+                  "by": "Naina Kapoor",
+                  "levelGap": 1,
+                  "stance": 1,
+                  "credits": 1
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "audit": [
+        {
+          "week": 7,
+          "type": "action",
+          "skill": "Systems Thinking",
+          "detail": "Posted work: Ops workflow cleanup",
+          "pts": 5
+        },
+        {
+          "week": 8,
+          "type": "action",
+          "skill": "Visual Communication",
+          "detail": "Posted work: Sales dashboard storyboarding",
+          "pts": 6
+        },
+        {
+          "week": 8,
+          "type": "validation",
+          "skill": "Visual Communication",
+          "detail": "Diya Mantri validated the work as an equal-level reviewer.",
+          "pts": 3
+        },
+        {
+          "week": 6,
+          "type": "action",
+          "skill": "Research Methods",
+          "detail": "Posted work: Competitor insight brief",
+          "pts": 3
+        },
+        {
+          "week": 6,
+          "type": "validation",
+          "skill": "Research Methods",
+          "detail": "Naina Kapoor validated the work from one level above.",
+          "pts": 4
+        }
+      ]
+    },
+    {
+      "username": "Naina Kapoor",
+      "password": "demo123",
+      "displayName": "Naina Kapoor",
+      "userLevel": "lead",
+      "week": 8,
+      "reviewCredits": 6,
+      "skills": [
+        {
+          "id": "s1",
+          "name": "Visual Communication",
+          "score": 71,
+          "lastActive": 8,
+          "history": [
+            {
+              "w": 2,
+              "s": 34
+            },
+            {
+              "w": 4,
+              "s": 46
+            },
+            {
+              "w": 6,
+              "s": 59
+            },
+            {
+              "w": 8,
+              "s": 71
+            }
+          ],
+          "works": [
+            {
+              "id": "n1",
+              "type": "project",
+              "title": "Leadership townhall narrative",
+              "detail": "Shaped the story arc and speaking visuals for the quarterly leadership townhall.",
+              "week": 8,
+              "validations": []
+            }
+          ]
+        },
+        {
+          "id": "s2",
+          "name": "Systems Thinking",
+          "score": 62,
+          "lastActive": 7,
+          "history": [
+            {
+              "w": 1,
+              "s": 28
+            },
+            {
+              "w": 3,
+              "s": 38
+            },
+            {
+              "w": 5,
+              "s": 49
+            },
+            {
+              "w": 7,
+              "s": 62
+            }
+          ],
+          "works": [
+            {
+              "id": "n2",
+              "type": "implementation",
+              "title": "Cross-team review loop",
+              "detail": "Set up a lightweight review loop between design, analytics and stakeholder teams.",
+              "week": 7,
+              "validations": []
+            }
+          ]
+        }
+      ],
+      "audit": [
+        {
+          "week": 8,
+          "type": "action",
+          "skill": "Visual Communication",
+          "detail": "Posted work: Leadership townhall narrative",
+          "pts": 6
+        }
+      ]
+    },
+    {
+      "username": "Ishita Rao",
+      "password": "demo123",
+      "displayName": "Ishita Rao",
+      "userLevel": "lead",
+      "week": 8,
+      "reviewCredits": 4,
+      "skills": [
+        {
+          "id": "s1",
+          "name": "Research Methods",
+          "score": 58,
+          "lastActive": 8,
+          "history": [
+            {
+              "w": 2,
+              "s": 24
+            },
+            {
+              "w": 4,
+              "s": 37
+            },
+            {
+              "w": 6,
+              "s": 48
+            },
+            {
+              "w": 8,
+              "s": 58
+            }
+          ],
+          "works": [
+            {
+              "id": "i1",
+              "type": "documentation",
+              "title": "Voice-of-user synthesis pack",
+              "detail": "Condensed interviews, support themes and survey responses into a single research pack.",
+              "week": 8,
+              "validations": []
+            }
+          ]
+        },
+        {
+          "id": "s2",
+          "name": "Systems Thinking",
+          "score": 54,
+          "lastActive": 6,
+          "history": [
+            {
+              "w": 1,
+              "s": 21
+            },
+            {
+              "w": 3,
+              "s": 31
+            },
+            {
+              "w": 5,
+              "s": 43
+            },
+            {
+              "w": 6,
+              "s": 54
+            }
+          ],
+          "works": [
+            {
+              "id": "i2",
+              "type": "collaboration",
+              "title": "Dependency escalation map",
+              "detail": "Mapped blockers and escalation paths across release dependencies.",
+              "week": 6,
+              "validations": []
+            }
+          ]
+        }
+      ],
+      "audit": [
+        {
+          "week": 8,
+          "type": "action",
+          "skill": "Research Methods",
+          "detail": "Posted work: Voice-of-user synthesis pack",
+          "pts": 3
+        }
+      ]
+    },
+    {
+      "username": "Aarav Shah",
+      "password": "demo123",
+      "displayName": "Aarav Shah",
+      "userLevel": "specialist",
+      "week": 8,
+      "reviewCredits": 4,
+      "skills": [
+        {
+          "id": "s1",
+          "name": "Visual Communication",
+          "score": 49,
+          "lastActive": 8,
+          "history": [
+            {
+              "w": 1,
+              "s": 17
+            },
+            {
+              "w": 3,
+              "s": 26
+            },
+            {
+              "w": 5,
+              "s": 37
+            },
+            {
+              "w": 8,
+              "s": 49
+            }
+          ],
+          "works": [
+            {
+              "id": "a1",
+              "type": "project",
+              "title": "Client recap deck refresh",
+              "detail": "Refined page hierarchy, page balance and takeaway framing in the client recap deck.",
+              "week": 8,
+              "validations": []
+            }
+          ]
+        }
+      ],
+      "audit": [
+        {
+          "week": 8,
+          "type": "action",
+          "skill": "Visual Communication",
+          "detail": "Posted work: Client recap deck refresh",
+          "pts": 6
+        }
+      ]
+    },
+    {
+      "username": "Rohan Mehta",
+      "password": "demo123",
+      "displayName": "Rohan Mehta",
+      "userLevel": "associate",
+      "week": 8,
+      "reviewCredits": 3,
+      "skills": [
+        {
+          "id": "s1",
+          "name": "Systems Thinking",
+          "score": 38,
+          "lastActive": 8,
+          "history": [
+            {
+              "w": 2,
+              "s": 15
+            },
+            {
+              "w": 4,
+              "s": 23
+            },
+            {
+              "w": 6,
+              "s": 31
+            },
+            {
+              "w": 8,
+              "s": 38
+            }
+          ],
+          "works": [
+            {
+              "id": "r1",
+              "type": "implementation",
+              "title": "Weekly handoff checklist",
+              "detail": "Created a simple checklist to reduce missed handoff steps across recurring workflows.",
+              "week": 8,
+              "validations": []
+            }
+          ]
+        }
+      ],
+      "audit": [
+        {
+          "week": 8,
+          "type": "action",
+          "skill": "Systems Thinking",
+          "detail": "Posted work: Weekly handoff checklist",
+          "pts": 5
+        }
+      ]
+    },
+    {
+      "username": "Kabir Jain",
+      "password": "demo123",
+      "displayName": "Kabir Jain",
+      "userLevel": "manager",
+      "week": 8,
+      "reviewCredits": 7,
+      "skills": [
+        {
+          "id": "s1",
+          "name": "Systems Thinking",
+          "score": 77,
+          "lastActive": 8,
+          "history": [
+            {
+              "w": 2,
+              "s": 35
+            },
+            {
+              "w": 4,
+              "s": 49
+            },
+            {
+              "w": 6,
+              "s": 63
+            },
+            {
+              "w": 8,
+              "s": 77
+            }
+          ],
+          "works": [
+            {
+              "id": "k1",
+              "type": "project",
+              "title": "Operating model redesign note",
+              "detail": "Documented a new operating model and decision flow for a wider reporting structure.",
+              "week": 8,
+              "validations": []
+            }
+          ]
+        }
+      ],
+      "audit": [
+        {
+          "week": 8,
+          "type": "action",
+          "skill": "Systems Thinking",
+          "detail": "Posted work: Operating model redesign note",
+          "pts": 6
+        }
+      ]
+    }
+  ],
+  "people": [
+    {
+      "name": "Aarav Shah",
+      "level": "specialist",
+      "designation": "Product Designer",
+      "company": "Northstar Labs"
+    },
+    {
+      "name": "Naina Kapoor",
+      "level": "lead",
+      "designation": "Design Lead",
+      "company": "Northstar Labs"
+    },
+    {
+      "name": "Rohan Mehta",
+      "level": "associate",
+      "designation": "Operations Associate",
+      "company": "Cinder Analytics"
+    },
+    {
+      "name": "Ishita Rao",
+      "level": "lead",
+      "designation": "Research Lead",
+      "company": "Meridian Research"
+    },
+    {
+      "name": "Kabir Jain",
+      "level": "manager",
+      "designation": "Strategy Manager",
+      "company": "Meridian Research"
+    },
+    {
+      "name": "Diya Mantri",
+      "level": "specialist",
+      "designation": "Experience Strategist",
+      "company": "Northstar Labs"
+    },
+    {
+      "name": "Akshay Singh",
+      "level": "specialist",
+      "designation": "Insights Specialist",
+      "company": "Cinder Analytics"
+    }
+  ]
+}
